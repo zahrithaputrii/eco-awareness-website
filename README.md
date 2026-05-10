@@ -5,7 +5,9 @@ This is a simple website project about caring for the environment.
 ## Menu
 - Home
 - About
+- Kegiatan
 - Contact
+  
 
 ## Built With
 - HTML
